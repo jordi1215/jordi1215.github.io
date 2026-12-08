@@ -1,268 +1,254 @@
-
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <script>
-        (function (i, s, o, g, r, a, m) {
-            i['GoogleAnalyticsObject'] = r;
-            i[r] = i[r] || function () {
-                (i[r].q = i[r].q || []).push(arguments)
-            }, i[r].l = 1 * new Date();
-            a = s.createElement(o),
-                m = s.getElementsByTagName(o)[0];
-            a.async = 1;
-            a.src = g;
-            m.parentNode.insertBefore(a, m)
-        })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jordi Ramos</title>
+  <meta name="description" content="Jordi Ramos is the cofounder and CTO of Gmango AI, where he builds Aiko, an AI voice doctor. Previously Prept and Microsoft; M.S. in Computer Science from UT Austin.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111418" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://jordi1215.github.io/">
+  <link rel="icon" type="image/jpeg" href="images/Jordi_headshot.jpeg">
+  <link rel="apple-touch-icon" href="images/Jordi_headshot.jpeg">
 
-        ga('create', 'UA-108114467-1', 'auto');
-        ga('send', 'pageview');
-    </script>
-    <meta name=viewport content=“width=800”>
-    <meta name="generator" content="HTML Tidy for Linux/x86 (vers 11 February 2007), see www.w3.org">
-    <link href='https://fonts.googleapis.com/css?family=Titillium Web' rel='stylesheet'>
-    <meta charset="utf-8">
-    <style type="text/css">
-        /* Design Credits: Jon Barron and Abhishek Kar and Saurabh Gupta*/
-        a {
-            color: #1772d0;
-            text-decoration: none;
-        }
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jordi Ramos">
+  <meta property="og:description" content="Cofounder and CTO of Gmango AI, building Aiko, an AI voice doctor.">
+  <meta property="og:url" content="https://jordi1215.github.io/">
+  <meta property="og:image" content="https://jordi1215.github.io/images/Jordi_headshot.jpeg">
+  <meta property="og:image:width" content="480">
+  <meta property="og:image:height" content="570">
+  <meta property="og:image:alt" content="Portrait of Jordi Ramos">
+  <meta name="twitter:card" content="summary">
 
-        a:focus, a:hover {
-            color: #f09228;
-            text-decoration: none;
-        }
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f5f6f8;
+      --text: #1b1f24;
+      --muted: #57606a;
+      --border: #e1e4e8;
+      --accent: #1f5fc8;
+      --accent-hover: #174a9c;
+      --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111418;
+        --surface: #1a1f25;
+        --text: #e6e8eb;
+        --muted: #a2abb5;
+        --border: #2c333b;
+        --accent: #7fb0ff;
+        --accent-hover: #a9caff;
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+    a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+    img { max-width: 100%; height: auto; display: block; }
 
-        body, td, th {
-            font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-            font-size: 16px;
-            font-weight: 400
-        }
+    .skip-link { position: absolute; left: -9999px; top: 0; }
+    .skip-link:focus { left: 1rem; top: 1rem; padding: .5rem .75rem; background: var(--bg); z-index: 10; }
 
-        heading {
-            font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-            font-size: 19px;
-            font-weight: 1000
-        }
+    .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
 
-        strong {
-            font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-            font-size: 16px;
-            font-weight: 800
-        }
+    /* Header */
+    .hero { padding: 3rem 0 1rem; display: grid; gap: 1.5rem; }
+    .hero figure { margin: 0; justify-self: center; text-align: center; }
+    .hero figure img { width: 11rem; height: auto; aspect-ratio: 480 / 570; object-fit: cover; border-radius: 1rem; }
+    .hero figcaption { margin-top: .35rem; font-size: .75rem; color: var(--muted); }
+    .hero h1 { margin: 0; font-size: 2.25rem; line-height: 1.15; letter-spacing: -0.02em; }
+    .tagline { margin: .35rem 0 0; color: var(--muted); }
+    .links { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+    .links a {
+      display: inline-block; padding: .3rem .8rem; border: 1px solid var(--border); border-radius: 999px;
+      text-decoration: none; font-size: .9rem; background: var(--surface);
+    }
+    .links a:hover { border-color: var(--accent); }
+    @media (min-width: 40rem) {
+      .hero { grid-template-columns: 1fr auto; align-items: center; padding-top: 4rem; }
+      .hero figure { order: 2; }
+    }
 
-        strongred {
-            font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-            color: 'red';
-            font-size: 16px
-        }
+    /* Sections */
+    section { padding: 1.5rem 0; border-top: 1px solid var(--border); }
+    .hero + section { border-top: 0; }
+    h2 { margin: 0 0 1rem; font-size: 1.35rem; letter-spacing: -0.01em; }
+    h3 { margin: 0; font-size: 1.05rem; line-height: 1.4; }
+    p { margin: 0 0 .9rem; }
+    .meta { color: var(--muted); font-size: .9rem; margin: .1rem 0 0; }
+    .small { font-size: .925rem; }
+    .small strong { font-weight: 600; }
 
-        sectionheading {
-            font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-            font-size: 22px;
-            font-weight: 600
-        }
-    </style>
-    <link rel="shortcut icon" type="image/jpeg" href="images/Jordi_headshot.jpeg"/>
-    <title>Jordi Ramos Chen</title>
-    <meta http-equiv="Content-Type" content="text/html; charset=us-ascii">
-    <link href='http://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic' rel='stylesheet'
-          type='text/css'>
-    <script async defer src="https://buttons.github.io/buttons.js"></script>
+    /* Experience */
+    .job { margin-bottom: 1.75rem; }
+    .job:last-child { margin-bottom: 0; }
+    .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; align-items: baseline; }
+    .job-head .dates { color: var(--muted); font-size: .9rem; white-space: nowrap; }
+    .role { font-style: italic; margin: .1rem 0 .4rem; }
+    .job ul { margin: .4rem 0 0; padding-left: 1.2rem; }
+    .job li { margin-bottom: .35rem; }
+
+    /* Publications */
+    .pub { display: grid; gap: 1rem; margin-bottom: 1.75rem; }
+    .pub:last-child { margin-bottom: 0; }
+    .pub img { width: 100%; max-width: 20rem; border-radius: .5rem; border: 1px solid var(--border); background: #fff; }
+    .pub p { margin: .25rem 0 0; }
+    @media (min-width: 40rem) {
+      .pub { grid-template-columns: 13rem 1fr; align-items: start; }
+    }
+
+    /* Education */
+    .edu { list-style: none; padding: 0; margin: 0; }
+    .edu li { margin-bottom: 1rem; }
+    .edu li:last-child { margin-bottom: 0; }
+
+    footer { padding: 2rem 0 3rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .85rem; }
+  </style>
 </head>
 <body>
-<table width="1000" border="0" align="center" cellspacing="0" cellpadding="20">
-    <tr>
-        <td halign="center">
-            <p align="center">
-                <font size="6">Jordi Ramos</font>
-            </p>
-        </td>
-    </tr>
-    <tr>
-        <td>
-            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-                <tr>
-                    <td width="67%" valign="middle">
-                        <p>I am a software engineer at Microsoft in the developer division. I received my Master's from 
-                            <a href="https://www.utexas.edu/">UT Austin</a> advised by <a href="http://www.cs.utexas.edu/users/grauman/">Prof. Kristen Grauman</a>. 
-                            I am looking for a Ph.D. position for Fall 2025. 
-                            My research interests lie in leveraging AI agents to enhance the workflow of software developers and researchers.
-                        </p>
-                        <p>In my undergrad, I worked with <a href="https://ece.byu.edu/directory/mike-wirthlin">Prof. Mike Wirthlin</a> on FPGA research at <a href="https://www.byu.edu/">Brigham Young University</a>.</p>
-                        <p align="center"><a>
-                        </a><a href="files/Resume.pdf">Resume</a> | </a><a
-                                href=mailto:jordi1215.jrc@gmail.com>E-Mail</a> | <a
-                                href="https://scholar.google.com/citations?user=9TyUfkAAAAAJ&hl=en&oi=sra">Google Scholar</a> |
-                            <a href="https://github.com/jordi1215">Github</a> |
-                            <a href="https://www.linkedin.com/in/jordi-ramos-chen-470940126/"> Linkedin</a>
-                            <!-- <a href="files/dissertation.pdf">Dissertation</a> -->
-                        </p>
-                    </td>
-                    <td width="100%" valign="top">
-                        <img src="files\Jordi_headshot.jpeg" width="95%">
-                        <p align="center">Photo credit: Natalie Neeley</p>
-                    </td>
-                </tr>
-            </table>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-                <tr>
-                    <td>
-                        <heading>News</heading>
-                    </td>
-                </tr>
-            </table>
-            <table class="news-table" width="100%" align="center" border="0" style="text-align: justify">
-                <colgroup>
-                    <col width="15%">
-                    <col width="85%">
-                </colgroup>
-                <tbody>
-                <tr>
-                    <td valign="top" align="center"><strong>January 2024</strong></td>
-                    <td>Joined Microsoft as a software Engineer.</td>
-                </tr>
-                <tr>
-                    <td valign="top" align="center"><strong>December 2024</strong></td>
-                    <td>Received my M.S. degree in CS from UT Austin with a thesis!</td>
-                </tr>
-                </tbody>
-            </table>
+  <div class="wrap">
+    <header class="hero">
+      <figure>
+        <img src="images/Jordi_headshot.jpeg" width="480" height="570" alt="Portrait of Jordi Ramos smiling, wearing a white T-shirt and a checkered shirt" fetchpriority="high">
+        <figcaption>Photo credit: Natalie Neeley</figcaption>
+      </figure>
+      <div>
+        <h1>Jordi Ramos</h1>
+        <p class="tagline">Cofounder &amp; CTO at Gmango AI · Bellevue, Washington</p>
+        <ul class="links" aria-label="Profiles and contact">
+          <li><a href="mailto:jordi1215.jrc@gmail.com">Email</a></li>
+          <li><a href="files/Resume.pdf">Resume (PDF)</a></li>
+          <li><a href="https://scholar.google.com/citations?user=9TyUfkAAAAAJ&amp;hl=en">Google Scholar</a></li>
+          <li><a href="https://github.com/jordi1215">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/jordi-ramos-chen-470940126/">LinkedIn</a></li>
+        </ul>
+      </div>
+    </header>
 
-            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-                <tr>
-                    <td width="100%" valign="middle">
-                        <heading>Publications</heading>
-                    </td>
-                </tr>
-            </table>
+    <main id="main">
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>Hi, I'm Jordi! I'm the cofounder and CTO of <a href="https://gmango.ai">Gmango AI</a>, where I build Aiko, an AI voice doctor, and run a telehealth and pharmacy service with 12,000+ users across Asia and Africa.</p>
+        <p>I also cofounded <a href="https://medprept.com">Prept</a> as its CTO and sole engineer, and before that I was a software engineer in Microsoft's Developer Division.</p>
+        <p>I have an M.S. in Computer Science with thesis from UT Austin, where I did research on audio-visual navigation advised by <a href="http://www.cs.utexas.edu/users/grauman/">Prof. Kristen Grauman</a>, and a B.S. in Computer Engineering from BYU, where I did FPGA research with <a href="https://ece.byu.edu/directory/mike-wirthlin">Prof. Mike Wirthlin</a>.</p>
+        <p class="small"><strong>Languages:</strong> Spanish (native), Mandarin Chinese (native), English (fluent), French (professional)</p>
+        <p class="small"><strong>Skills:</strong> Python, Java, TypeScript, Flutter, AWS, LLM tool-calling, agent evals, LiveKit, STT/TTS, Stripe, PyTorch</p>
+      </section>
 
-            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-                <tr onmouseout="sim2real_start()" onmouseover="sim2real_stop()">
-                    <td width="35%">
-                        <div class="one">
-                            <!-- <div class="two" id='sim2real'><img src='images/sim2real.png' alt="sym" width="80%"
-                                                              style="border-style: none"></div> -->
-                            <!-- center the image -->
-                            <div class="two" id='sim2real' style="display: flex; justify-content: center; align-items: center;">
-                                <img src='images/sim2real.png' alt="sym" width="80%" style="border-style: none">
-                        </div>
-                        <script type="text/javascript">
-                            function sim2real_start() {
-                                document.getElementById('sim2real').style.opacity = "0.9";
-                            }
+      <section id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
 
-                            function sim2real_stop() {
-                                document.getElementById('sim2real').style.opacity = "1";
-                            }
+        <article class="job">
+          <div class="job-head">
+            <h3><a href="https://gmango.ai">Gmango AI</a></h3>
+            <span class="dates"><time datetime="2025-03">Mar 2025</time> – Present</span>
+          </div>
+          <p class="role">Cofounder &amp; CTO <span class="meta">· Bellevue, Washington</span></p>
+          <ul>
+            <li>Designed and shipped Aiko, an AI voice doctor that turns a symptom conversation into a cited health report. The visit updates the body map as the patient talks and reads a memory block of the patient's record and this visit. Tavily search cites reputable medical sources.</li>
+            <li>Built a safety layer that screens medication recommendations against the patient's allergies and drug interactions before the patient hears them.</li>
+            <li>Interviewed clinicians on site in Indonesia, learned they would not trust unsourced answers, and removed unsourced answers from Aiko.</li>
+            <li>Grew Gmango's telehealth and pharmacy service from zero to 12,000+ users and 5,700+ consultations across Asia and Africa. Partnered with the Governor of Maluku, a province of about 1,400 islands in eastern Indonesia, to roll the service out there.</li>
+          </ul>
+        </article>
 
-                            friendly_stop()
-                        </script>
-                    </td>
-                    <td valign="top" width="65%">
-                        <p><a href="https://vision.cs.utexas.edu/projects/sim2real/">
-                            <img src="images/new.png" alt="[NEW]" width="5%" style="border-style: none">
-                            <heading>Sim2Real Transfer for Audio-Visual Navigation with
-                                Frequency-Adaptive Acoustic Field Prediction</heading>
-                        </a><br>Changan Chen*, <strong>Jordi Ramos*</strong>, Anshul Tomar*, Kristen Grauman<br>
-                            <em>arXiv, 2024<br></em>
-                            <em>CVPR Embodied AI Workshop, 2024<br></em>
-                            <a href="https://arxiv.org/pdf/2405.02821">paper |</a>
-                            <a href="https://vision.cs.utexas.edu/projects/sim2real/">project</a>
-                    </td>
-                </tr>
+        <article class="job">
+          <div class="job-head">
+            <h3><a href="https://medprept.com">Prept</a></h3>
+            <span class="dates"><time datetime="2025-10">Oct 2025</time> – <time datetime="2026-08">Aug 2026</time></span>
+          </div>
+          <p class="role">Cofounder &amp; CTO <span class="meta">· Austin, Texas (Remote)</span></p>
+          <ul>
+            <li>As sole engineer, built Prept on the side, from mentor and student interviews to a live medical-mentorship marketplace (MCAT through residency), with 325+ users, 100+ mentors, 200+ completed sessions, and $13,000+ in student payments.</li>
+            <li>Killed a calendar-only prototype after mentor interviews and shipped mentor discovery and paid booking on Stripe Connect.</li>
+            <li>Designed and shipped Google and Outlook calendar sync for paid booking, with availability, external-event blocking, and credential reconnect, so mentors book without double-booking.</li>
+            <li>Built the Prept lesson on LiveKit, with a forwarding server, per-browser audio recording, and Excalidraw stroke sync.</li>
+          </ul>
+        </article>
 
+        <article class="job">
+          <div class="job-head">
+            <h3>Microsoft</h3>
+            <span class="dates"><time datetime="2024-01">Jan 2024</time> – <time datetime="2025-03">Mar 2025</time></span>
+          </div>
+          <p class="role">Software Engineer – Developer Division <span class="meta">· Redmond, Washington</span></p>
+          <ul>
+            <li>Shipped Visual Studio Razor tooling APIs used by tooling and generators, with the .NET runtime and C# compiler teams.</li>
+            <li>Implemented Fairlearn grid-search and Lagrange-multiplier reductions in ML.NET, improving fairness metrics for binary classification by 30% at the same model accuracy.</li>
+          </ul>
+        </article>
+      </section>
 
-                <tr onmouseout="soundingactions_start()" onmouseover="soundingactions_stop()">
-                    <td width="35%">
-                        <div class="one">
-                            <div class="two" id='soundingactions'><img src='images/afp.png' alt="sym" width="100%"
-                                                              style="border-style: none"></div>
-                        </div>
-                        <script type="text/javascript">
-                            function soundingactions_start() {
-                                document.getElementById('soundingactions').style.opacity = "0.9";
-                            }
+      <section id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">Publications</h2>
 
-                            function soundingactions_stop() {
-                                document.getElementById('soundingactions').style.opacity = "1";
-                            }
+        <article class="pub">
+          <img src="images/sim2real.webp" width="640" height="549" loading="lazy" decoding="async"
+               alt="A wheeled robot with a microphone and camera mast in an office hallway, next to a predicted acoustic field heatmap and a navigation map">
+          <div>
+            <h3>Sim2Real Transfer for Audio-Visual Navigation with Frequency-Adaptive Acoustic Field Prediction</h3>
+            <p>Changan Chen*, <strong>Jordi Ramos</strong>*, Anshul Tomar*, Kristen Grauman</p>
+            <p class="meta"><em>IROS 2024</em> · <em>CVPR Embodied AI Workshop 2024</em> · *equal contribution</p>
+            <p><a href="https://arxiv.org/pdf/2405.02821">Paper</a> · <a href="https://vision.cs.utexas.edu/projects/sim2real/">Project page</a></p>
+          </div>
+        </article>
 
-                            friendly_stop()
-                        </script>
-                    </td>
-                    <td valign="top" width="65%">
-                        <p><a href="https://repositories.lib.utexas.edu/items/42ee78ec-d0c8-4be6-adc1-fa32c76b5667">
-                            <img src="images/new.png" alt="[NEW]" width="5%" style="border-style: none">
-                            <heading>Acoustic field prediction for continuous audio-visual navigation with interaction-free learning</heading>
-                        </a><br><strong>Jordi Ramos</strong><br>
-                            <em>repositories.lib.utexas.edu, 2023<br></em>
-                            <a href="https://repositories.lib.utexas.edu/server/api/core/bitstreams/4267aee0-7072-4a63-b591-46e5d5c5e92e/content">paper </a>
-                    </td>
-                </tr>
+        <article class="pub">
+          <img src="images/afp.webp" width="760" height="415" loading="lazy" decoding="async"
+               alt="System diagram: depth image and left and right audio feed an acoustic field prediction model, whose output guides a Fast Marching Method planner">
+          <div>
+            <h3>Acoustic field prediction for continuous audio-visual navigation with interaction-free learning</h3>
+            <p><strong>Jordi Ramos</strong></p>
+            <p class="meta"><em>Master's thesis, The University of Texas at Austin, 2023</em></p>
+            <p><a href="https://repositories.lib.utexas.edu/items/42ee78ec-d0c8-4be6-adc1-fa32c76b5667">Thesis record</a> · <a href="https://repositories.lib.utexas.edu/server/api/core/bitstreams/4267aee0-7072-4a63-b591-46e5d5c5e92e/content">Thesis PDF</a></p>
+          </div>
+        </article>
+      </section>
 
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ul class="edu">
+          <li>
+            <div class="job-head">
+              <h3>The University of Texas at Austin</h3>
+              <span class="meta"><time datetime="2023-12">Dec 2023</time></span>
+            </div>
+            <p class="meta">M.S. in Computer Science with Thesis · GPA 3.875</p>
+          </li>
+          <li>
+            <div class="job-head">
+              <h3>Brigham Young University</h3>
+              <span class="meta"><time datetime="2021-08">Aug 2021</time></span>
+            </div>
+            <p class="meta">B.S. in Computer Engineering · GPA 3.79</p>
+          </li>
+        </ul>
+      </section>
 
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>The best way to reach me is by email at <a href="mailto:jordi1215.jrc@gmail.com">jordi1215.jrc@gmail.com</a>. You can also find me on <a href="https://www.linkedin.com/in/jordi-ramos-chen-470940126/">LinkedIn</a> and <a href="https://github.com/jordi1215">GitHub</a>.</p>
+      </section>
+    </main>
 
-
-                <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-                    <tbody>
-                    <tr>
-                        <td>
-                            <heading>Affiliations</heading>
-                        </td>
-                    </tr>
-                    </tbody>
-                </table>
-                <table align="center">
-                    <tbody>
-                    <tr>
-                        <td width="16%" align="center">
-                            <a href="https://www.byu.edu/" target="_blank">
-                                <img style="width:120px" src="images/BYU.png"></a>&nbsp
-                        </td>
-                        <td width="16%" align="center">
-                            <a href="https://www.utexas.edu/" target="_blank">
-                                <img style="width:120px" src="images/ut.png"></a>&nbsp
-                        </td>
-                        <td width="16%" align="center">
-                            <a href="https://www.microsoft.com/en-us/" target="_blank">
-                                <img style="width:120px" src="images/microsoft.png"></a>&nbsp
-                        </td>
-                    </tr>
-                    <tr>
-                        <td width="20%" align="center"><font size="2">BYU<br>2016 - 2021</font></td>
-                        <td width="20%" align="center"><font size="2">UT AUSTIN<br>2021 - 2023</font></td>
-                        <td width="20%" align="center"><font size="2">Microsoft<br>2024 - present</font></td>
-                    </tr>
-                    </tbody>
-                </table>
-
-            <!--<table id="thanks" width="100%" align="center" border="0" cellspacing="0" cellpadding="20">-->
-            <!--<tr>-->
-            <!--<td>-->
-            <!--<br>-->
-            <!--<p align="right"><font size="2">-->
-            <!--<a href="http://www.cs.berkeley.edu/~barron/">(imitation is the sincerest form of flattery)</a>-->
-            <!--</font>-->
-            <!--</p>-->
-            <!--</td>-->
-            <!--</tr>-->
-            <!--</table>-->
-            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-                <tbody>
-                <tr>
-                    <td><br>
-                        <p align="right"><font size="2">
-                            Template credits: <a href="https://unnat.github.io/">Unnat</a>
-                        </font></p></td>
-                </tr>
-                </tbody>
-            </table>
-
-        </td>
-    </tr>
-</table>
+    <footer>
+      <p>© 2026 Jordi Ramos · Bellevue, Washington</p>
+    </footer>
+  </div>
 </body>
 </html>
